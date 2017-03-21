@@ -4,36 +4,6 @@ The [`BottomNavigationView`](https://developer.android.com/reference/android/sup
 
 `compile 'com.android.support:design:{latest_version}'`
 
-To have the bottom nav bar hide when scrolling downwards and reappear when scrolling back up, use the
-`ScrollDownBehavior` (part of the base module) when it is part of a `CoordinatorLayout`:
-
-```xml
-<android.support.design.widget.CoordinatorLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent">
-    
-
-    <android.support.v7.widget.RecyclerView
-        android:id="@+id/recyclerView"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"/>
-        
-
-    <android.support.design.widget.BottomNavigationView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_gravity="bottom"
-        app:layout_behavior="@string/mdt_scroll_down_behavior"
-        app:menu="@menu/menu_of_items"/>
-        
-
-</android.support.design.widget.CoordinatorLayout>
-```
-
-The string resource to use is `R.string.mdt_scroll_down_behavior`.
-
 ## XML Attributes
 
 |Attribute|Type|Java Method|Default Value|Description|
@@ -105,3 +75,35 @@ bottomNav.setOnNavigationItemSelectedListener(new OnNavigationItemSelectedListen
 ```
 
 Return `true` if you wish to display the selected item as selected, `false` if you want to cancel the selection.
+
+## Material Design Toolbox Extras
+
+To have the bottom nav bar hide when scrolling downwards and reappear when scrolling back up, use the
+`ScrollDownBehavior` (part of the base module) when it is part of a `CoordinatorLayout`:
+
+```xml
+<android.support.design.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    
+
+    <android.support.v7.widget.RecyclerView
+        android:id="@+id/recyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+        
+
+    <android.support.design.widget.BottomNavigationView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        app:layout_behavior="@string/mdt_scroll_down_behavior"
+        app:menu="@menu/menu_of_items"/>
+        
+
+</android.support.design.widget.CoordinatorLayout>
+```
+
+The string resource to use is `R.string.mdt_scroll_down_behavior`.
