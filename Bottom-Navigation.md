@@ -4,7 +4,7 @@ The [`BottomNavigationView`](https://developer.android.com/reference/android/sup
 
 `compile 'com.android.support:design:{latest_version}'`
 
-## XML Attributes
+# XML Attributes
 
 |Attribute|Type|Java Method|Default Value|Description|
 |:----:|:----:|:-----:|:-----:|:------|
@@ -12,7 +12,7 @@ The [`BottomNavigationView`](https://developer.android.com/reference/android/sup
 |`itemTextColor`|Color|`setItemTextColor(ColorStateList)`|R.attr.textColorSecondary|Set the colors to use for the different states (normal, selected, focused, etc.) of the menu item text
 |`menu`|Menu|`inflateMenu(@MenuRes int)`|None|Menu resource to create tabs from
 
-## How to Use
+# How to Use
 
 To set up tabs in the `BottomNavigationView`, create a menu resource file with three to five items:
 
@@ -76,7 +76,7 @@ bottomNav.setOnNavigationItemSelectedListener(new OnNavigationItemSelectedListen
 
 Return `true` if you wish to display the selected item as selected, `false` if you want to cancel the selection.
 
-## Material Design Toolbox Extras
+# Material Design Toolbox Extras
 
 To have the bottom nav bar hide when scrolling downwards and reappear when scrolling back up, use the
 `ScrollDownBehavior` (part of the base module) when it is part of a `CoordinatorLayout`:
